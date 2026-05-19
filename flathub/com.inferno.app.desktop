@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Inferno
+Comment=Professional Bootable USB Forge for Linux
+Exec=inferno_usb_forge
+Icon=com.inferno.app
+Terminal=false
+Type=Application
+Categories=Utility;System;

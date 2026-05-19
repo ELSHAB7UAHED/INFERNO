@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.inferno.app</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Inferno</name>
+  <summary>Professional Bootable USB Forge for Linux</summary>
+  <description>
+    <p>
+      Inferno is a powerful, modern, and professional tool for creating bootable USB drives on Linux.
+      It provides advanced features like secure wiping, drive cloning, image backup, and S.M.A.R.T health checking.
+    </p>
+  </description>
+  <launchable type="desktop-id">com.inferno.app.desktop</launchable>
+  <url type="homepage">https://github.com/ELSHAB7UAHED/INFERNO</url>
+  <url type="bugtracker">https://github.com/ELSHAB7UAHED/INFERNO/issues</url>
+  <developer_name>Ahmed Nour</developer_name>
+  <update_contact>inferno@example.com</update_contact>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="1.0.0" date="2026-05-19">
+      <description>
+        <p>Initial release of Inferno USB Forge.</p>
+      </description>
+    </release>
+  </releases>
+</component>
